@@ -10,10 +10,10 @@
 | 姓名  | 角色   | GitHub ID     | Email                    | 地标  | 
 |-----|------|---------------|--------------------------|-------| 
 | 大虾 | 产品经理 | RamyWu | 592075424@qq.com | 北京 |
-| 北燕 | 首席文案师   | shibeiyan         | ？              | 北京  | 
+| 北燕 | 首席文案师   | shibeiyan         | shibeiyan@163.com  | 北京  | 
 | 于砚冰 | 视频制作师   | yuyanbing     |  xfirey@163.com  | 天津  | 
 | 袁菱彬 | 首席设计师   | Yuanlingbin    | lingbiny@gmail.com  | 广东/德国 | 
-| 刘思思  | 观察员  | SissiLiu    | finedc@sina.cn        | 北京 | 
+| 刘思思  | 观察员  | SissiLiu    | finedc@sina.cn | 北京 | 
 | 刘继刚  | 观察员  | chidaozhe    | liujigang0911@163.com  | 山东青岛 | 
 |TBD| 观察员 | ？     |  ？？ | ？？  | 
 
