@@ -8,7 +8,7 @@
 - [设计师网址导航](http://hao.uisdc.com/)
 - [UI中国](http://www.ui.cn/)
 - [颜色搭配调色板](http://www.peise.net/palette/)
-
+- [699pic 摄图网-正版摄影高清图片免费下载](http://699pic.com/)
 
 免费高清图片网站
 
